@@ -1,0 +1,404 @@
+{
+  "en": {
+    "welcome": {
+      "title": "Premium Digital Banking",
+      "subtitle": "Experience the next generation of secure and seamless financial onboarding.",
+      "getStarted": "Get Started",
+      "secureIdentity": "Secure Identity",
+      "secureIdentityDesc": "State-of-the-art AI for identity verification.",
+      "instantProcessing": "Instant Processing",
+      "instantProcessingDesc": "Get verified and start banking in minutes.",
+      "bankGradeSecurity": "Bank-Grade Security",
+      "bankGradeSecurityDesc": "Enterprise-grade encryption for your data."
+    },
+    "login": {
+      "welcomeBack": "Welcome Back",
+      "enterMobile": "Enter your mobile number to continue with secure banking",
+      "mobileLabel": "Mobile Number",
+      "sendOtp": "Send OTP",
+      "verification": "Verification",
+      "enterOtp": "Enter the 6-digit code sent to +91",
+      "resendIn": "Resend in",
+      "resendOtp": "Resend OTP",
+      "verifyLogin": "Verify & Login",
+      "changeMobile": "Change Mobile Number"
+    },
+    "dashboard": {
+      "welcome": "Welcome back,",
+      "user": "Rahul Sharma",
+      "completeKyc": "Complete KYC",
+      "newUser": "New User",
+      "fullProcess": "Complete the full 12-step verification process",
+      "updateKyc": "Update KYC",
+      "blockchainConcept": "Blockchain Concept",
+      "blockchainDesc": "Your KYC is securely stored as a digital certificate",
+      "blockchainVerified": "Blockchain Verified",
+      "fastVerification": "Fast verification • No re-upload needed",
+      "recentActivity": "Recent Activity",
+      "status": "In Progress",
+      "bankingServices": "Banking Services",
+      "bankHistory": "Bank History",
+      "loans": "Loans",
+      "transactions": "Transactions",
+      "services": "Services"
+    },
+    "common": {
+      "continue": "Continue",
+      "back": "Back",
+      "submit": "Submit",
+      "verify": "Verify",
+      "confirm": "Confirm",
+      "cancel": "Cancel"
+    },
+    "aadhaar": {
+      "title": "Aadhaar Verification",
+      "subtitle": "Verify your identity using your 12-digit Aadhaar number",
+      "label": "Aadhaar Number",
+      "placeholder": "XXXX XXXX XXXX",
+      "otpSent": "An OTP has been sent to your Aadhaar-linked mobile number"
+    },
+    "mpin": {
+      "setup": "Set Up MPIN",
+      "confirm": "Confirm MPIN",
+      "enter4Digit": "Enter a 4-digit MPIN for secure login",
+      "reEnter": "Re-enter your 4-digit MPIN",
+      "matchError": "MPINs do not match",
+      "success": "MPIN Set Successfully!"
+    },
+    "declaration": {
+      "title": "Declaration & Review",
+      "subtitle": "Please review your details before submitting",
+      "terms": "I agree to the Terms & Conditions and Privacy Policy",
+      "consent": "I hereby give my consent for Aadhaar-based eKYC verification",
+      "summary": "Summary of Details",
+      "documents": "Uploaded Documents"
+    },
+    "face": {
+      "title": "Face Verification",
+      "subtitle": "Hold your phone at eye level",
+      "verified": "Face Verified!",
+      "matching": "Matching successful with Aadhaar data",
+      "instruction": "Ensure you are in a well-lit area with a neutral background",
+      "processing": "Analyzing face features...",
+      "verifyNow": "Verify Now"
+    },
+    "success": {
+      "title": "KYC Submitted Successfully",
+      "subtitle": "Your application has been received and is being processed by our compliance team.",
+      "refId": "Reference ID",
+      "submissionDate": "Submission Date",
+      "status": "Current Status",
+      "underReview": "Under Review",
+      "nextSteps": "What happens next?",
+      "step1": "Our team verifies your documents (24-48h)",
+      "step2": "Background identity check completion",
+      "step3": "Full access to banking services unlocked",
+      "goDashboard": "Go to Dashboard"
+    },
+    "kycStart": {
+      "title": "Verify Your Identity",
+      "subtitle": "To comply with banking regulations and secure your account, we need to verify your details. This is a one-time process.",
+      "needTitle": "What you'll need:",
+      "aadhaarTitle": "Aadhaar Card",
+      "aadhaarSub": "12-digit number for digital verification",
+      "mobileTitle": "Linked Mobile",
+      "mobileSub": "To receive secure OTP for Aadhaar",
+      "videoTitle": "Video KYC",
+      "videoSub": "Quick face match in a well-lit area",
+      "secureNotice": "Bank-grade 256-bit SSL encryption",
+      "begin": "Begin Verification"
+    },
+    "personal": {
+      "title": "Personal Details",
+      "basicInfo": "Basic Information",
+      "firstName": "First Name",
+      "middleName": "Middle Name (Optional)",
+      "lastName": "Last Name",
+      "dob": "Date of Birth",
+      "gender": "Gender",
+      "mobile": "Mobile Number (Read-only)",
+      "email": "Email ID"
+    },
+    "docs": {
+      "title": "Upload Proof of Identity",
+      "subtitle": "Please upload clear photos of your original documents for verification.",
+      "idType": "ID Proof Type",
+      "uploadFront": "Upload Front Side",
+      "uploadBack": "Upload Back Side",
+      "uploadSub": "Clear image or PDF",
+      "guideTitle": "Guidelines for Upload",
+      "guide1": "Document must be original (no photocopies)",
+      "guide2": "Avoid glare or shadows from camera flash",
+      "guide3": "All four edges of the document must be visible",
+      "cameraAlign": "Align ID inside frame"
+    }
+  },
+  "ta": {
+    "welcome": {
+      "title": "பிரீமியம் டிஜிட்டல் வங்கி",
+      "subtitle": "பாதுகாப்பான மற்றும் தடையற்ற நிதி ஆன்போர்டிங்கின் அடுத்த தலைமுறையை அனுபவிக்கவும்.",
+      "getStarted": "தொடங்குங்கள்",
+      "secureIdentity": "பாதுகாப்பான அடையாளம்",
+      "secureIdentityDesc": "அடையாள சரிபார்ப்புக்கான அதிநவீன AI.",
+      "instantProcessing": "உடனடி செயலாக்கம்",
+      "instantProcessingDesc": "நிமிடங்களில் சரிபார்க்கப்பட்டு வங்கியைத் தொடங்குங்கள்.",
+      "bankGradeSecurity": "வங்கி தர பாதுகாப்பு",
+      "bankGradeSecurityDesc": "உங்கள் தரவுகளுக்கான நிறுவன தர குறியாக்கம்."
+    },
+    "login": {
+      "welcomeBack": "மீண்டும் வருக",
+      "enterMobile": "பாதுகாப்பான வங்கியுடன் தொடர உங்கள் மொபைல் எண்ணை உள்ளிடவும்",
+      "mobileLabel": "மொபைல் எண்",
+      "sendOtp": "OTP அனுப்பவும்",
+      "verification": "சரிபார்ப்பு",
+      "enterOtp": "மொபைலுக்கு அனுப்பப்பட்ட 6 இலக்க குறியீட்டை உள்ளிடவும்",
+      "resendIn": "மீண்டும் அனுப்ப",
+      "resendOtp": "OTP மீண்டும் அனுப்பவும்",
+      "verifyLogin": "சரிபார்த்து உள்நுழையவும்",
+      "changeMobile": "மொபைல் எண்ணை மாற்றவும்"
+    },
+    "dashboard": {
+      "welcome": "மீண்டும் வருக,",
+      "user": "ராகுல் சர்மா",
+      "completeKyc": "KYC முடிக்கவும்",
+      "newUser": "புதிய பயனர்",
+      "fullProcess": "முழுமையான 12-படி சரிபார்ப்பு செயல்முறையை முடிக்கவும்",
+      "updateKyc": "KYC புதுப்பிக்கவும்",
+      "blockchainConcept": "பிளாக்செயின் கருத்து",
+      "blockchainDesc": "உங்கள் KYC டிஜிட்டல் சான்றிதழாக பாதுகாப்பாக சேமிக்கப்பட்டுள்ளது",
+      "blockchainVerified": "பிளாக்செயின் சரிபார்க்கப்பட்டது",
+      "fastVerification": "வேகமான சரிபார்ப்பு • மீண்டும் பதிவேற்ற தேவையில்லை",
+      "recentActivity": "சமீபத்திய நடவடிக்கை",
+      "status": "செயல்பாட்டில் உள்ளது",
+      "bankingServices": "வங்கி சேவைகள்",
+      "bankHistory": "வங்கி வரலாறு",
+      "loans": "கடன்கள்",
+      "transactions": "பரிவர்த்தனைகள்",
+      "services": "சேவைகள்"
+    },
+    "common": {
+      "continue": "தொடரவும்",
+      "back": "பின்னால்",
+      "submit": "சமர்ப்பிக்கவும்",
+      "verify": "சரிபார்க்கவும்",
+      "confirm": "உறுதிப்படுத்தவும்",
+      "cancel": "ரத்துசெய்"
+    },
+    "aadhaar": {
+      "title": "ஆதார் சரிபார்ப்பு",
+      "subtitle": "உங்கள் 12 இலக்க ஆதார் எண்ணைப் பயன்படுத்தி உங்கள் அடையாளத்தைச் சரிபார்க்கவும்",
+      "label": "ஆதார் எண்",
+      "placeholder": "XXXX XXXX XXXX",
+      "otpSent": "உங்கள் ஆதார் இணைக்கப்பட்ட மொபைல் எண்ணுக்கு ஒரு OTP அனுப்பப்பட்டுள்ளது"
+    },
+    "mpin": {
+      "setup": "MPIN அமைக்கவும்",
+      "confirm": "MPIN ஐ உறுதிப்படுத்தவும்",
+      "enter4Digit": "பாதுகாப்பான உள்நுழைவுக்கு 4 இலக்க MPIN ஐ உள்ளிடவும்",
+      "reEnter": "உங்கள் 4 இலக்க MPIN ஐ மீண்டும் உள்ளிடவும்",
+      "matchError": "MPIN கள் பொருந்தவில்லை",
+      "success": "MPIN வெற்றிகரமாக அமைக்கப்பட்டது!"
+    },
+    "declaration": {
+      "title": "அறிவிப்பு மற்றும் மதிப்பாய்வு",
+      "subtitle": "சமர்ப்பிக்கும் முன் உங்கள் விவரங்களை மதிப்பாய்வு செய்யவும்",
+      "terms": "விதிமுறைகள் மற்றும் நிபந்தனைகள் மற்றும் தனியுரிமைக் கொள்கையை நான் ஒப்புக்கொள்கிறேன்",
+      "consent": "ஆதார் அடிப்படையிலான eKYC சரிபார்ப்புக்கு நான் இதன் மூலம் எனது ஒப்புதலை வழங்குகிறேன்",
+      "summary": "விவரங்களின் சுருக்கம்",
+      "documents": "பதிவேற்றப்பட்ட ஆவணங்கள்"
+    },
+    "face": {
+      "title": "முக சரிபார்ப்பு",
+      "subtitle": "உங்கள் தொலைபேசியை கண் மட்டத்தில் வைத்திருங்கள்",
+      "verified": "முகம் சரிபார்க்கப்பட்டது!",
+      "matching": "ஆதார் தரவுகளுடன் பொருத்தம் வெற்றிகரமாக முடிந்தது",
+      "instruction": "நீங்கள் நல்ல வெளிச்சம் உள்ள இடத்தில் நடுநிலையான பின்னணியுடன் இருப்பதை உறுதி செய்யவும்",
+      "processing": "முக அம்சங்களை பகுப்பாய்வு செய்கிறது...",
+      "verifyNow": "இப்போது சரிபார்க்கவும்"
+    },
+    "success": {
+      "title": "KYC வெற்றிகரமாக சமர்ப்பிக்கப்பட்டது",
+      "subtitle": "உங்கள் விண்ணப்பம் பெறப்பட்டது மற்றும் எங்கள் இணக்கக் குழுவால் பரிசீலிக்கப்படுகிறது.",
+      "refId": "குறிப்பு ஐடி",
+      "submissionDate": "சமர்ப்பித்த தேதி",
+      "status": "தற்போதைய நிலை",
+      "underReview": "மதிப்பாய்வில் உள்ளது",
+      "nextSteps": "அடுத்து என்ன நடக்கும்?",
+      "step1": "எங்கள் குழு உங்கள் ஆவணங்களை சரிபார்க்கிறது (24-48 மணிநேரம்)",
+      "step2": "பின்னணி அடையாள சரிபார்ப்பு நிறைவு",
+      "step3": "வங்கி சேவைகளுக்கான முழு அணுகல் திறக்கப்பட்டது",
+      "goDashboard": "டாஷ்போர்டிற்குச் செல்லவும்"
+    },
+    "kycStart": {
+      "title": "உங்கள் அடையாளத்தைச் சரிபார்க்கவும்",
+      "subtitle": "வங்கி விதிமுறைகளுக்கு இணங்கவும் உங்கள் கணக்கைப் பாதுகாக்கவும், உங்கள் விவரங்களை நாங்கள் சரிபார்க்க வேண்டும். இது ஒரு முறை செயல்முறை.",
+      "needTitle": "உங்களுக்குத் தேவையானவை:",
+      "aadhaarTitle": "ஆதார் அட்டை",
+      "aadhaarSub": "டிஜிட்டல் சரிபார்ப்புக்கான 12 இலக்க எண்",
+      "mobileTitle": "இணைக்கப்பட்ட மொபைல்",
+      "mobileSub": "ஆதாருக்கான பாதுகாப்பான OTP ஐப் பெற",
+      "videoTitle": "வீடியோ KYC",
+      "videoSub": "நன்கு ஒளிரும் பகுதியில் விரைவான முக பொருத்தம்",
+      "secureNotice": "வங்கி தர 256-பிட் SSL என்க்ரிப்ஷன்",
+      "begin": "சரிபார்ப்பைத் தொடங்குங்கள்"
+    },
+    "personal": {
+      "title": "தனிப்பட்ட விவரங்கள்",
+      "basicInfo": "அடிப்படை தகவல்",
+      "firstName": "முதல் பெயர்",
+      "middleName": "நடுப் பெயர் (விருப்பமானது)",
+      "lastName": "குடும்பப் பெயர்",
+      "dob": "பிறந்த தேதி",
+      "gender": "பாலினம்",
+      "mobile": "மொபைல் எண் (படிக்க மட்டும்)",
+      "email": "மின்னஞ்சல் ஐடி"
+    },
+    "docs": {
+      "title": "அடையாளச் சான்றைப் பதிவேற்றவும்",
+      "subtitle": "சரிபார்ப்பிற்காக உங்கள் அசல் ஆவணங்களின் தெளிவான புகைப்படங்களைப் பதிவேற்றவும்.",
+      "idType": "அடையாளச் சான்று வகை",
+      "uploadFront": "முன்பக்கத்தைப் பதிவேற்றவும்",
+      "uploadBack": "பின்பக்கத்தைப் பதிவேற்றவும்",
+      "uploadSub": "தெளிவான படம் அல்லது PDF",
+      "guideTitle": "பதிவேற்றத்திற்கான வழிகாட்டுதல்கள்",
+      "guide1": "ஆவணம் அசலாக இருக்க வேண்டும் (நகல்கள் அல்ல)",
+      "guide2": "கேமரா ஃபிளாஷிலிருந்து கண்ணை கூசும் அல்லது நிழல்களைத் தவிர்க்கவும்",
+      "guide3": "ஆவணத்தின் நான்கு விளிம்புகளும் தெரிய வேண்டும்",
+      "cameraAlign": "சட்டத்திற்குள் ஐடியை சீரமைக்கவும்"
+    }
+  },
+  "hi": {
+    "welcome": {
+      "title": "प्रीमियम डिजिटल बैंकिंग",
+      "subtitle": "सुरक्षित और निर्बाध वित्तीय ऑनबोर्डिंग की अगली पीढ़ी का अनुभव करें।",
+      "getStarted": "शुरू करें",
+      "secureIdentity": "सुरक्षित पहचान",
+      "secureIdentityDesc": "पहचान सत्यापन के लिए अत्याधुनिक AI।",
+      "instantProcessing": "त्वरित प्रसंस्करण",
+      "instantProcessingDesc": "मिनटों में सत्यापित हों और बैंकिंग शुरू करें।",
+      "bankGradeSecurity": "बैंक-ग्रेड सुरक्षा",
+      "bankGradeSecurityDesc": "आपके डेटा के लिए एंटरप्राइज-ग्रेड एन्क्रिप्शन।"
+    },
+    "login": {
+      "welcomeBack": "वापस स्वागत है",
+      "enterMobile": "सुरक्षित बैंकिंग जारी रखने के लिए अपना मोबाइल नंबर दर्ज करें",
+      "mobileLabel": "मोबाइल नंबर",
+      "sendOtp": "OTP भेजें",
+      "verification": "सत्यापन",
+      "enterOtp": "मोबाइल पर भेजा गया 6-अंकीय कोड दर्ज करें",
+      "resendIn": "दोबारा भेजें",
+      "resendOtp": "OTP दोबारा भेजें",
+      "verifyLogin": "सत्यापित करें और लॉगिन करें",
+      "changeMobile": "मोबाइल नंबर बदलें"
+    },
+    "dashboard": {
+      "welcome": "वापस स्वागत है,",
+      "user": "राहुल शर्मा",
+      "completeKyc": "KYC पूरा करें",
+      "newUser": "नया उपयोगकर्ता",
+      "fullProcess": "पूर्ण 12-चरणीय सत्यापन प्रक्रिया पूरी करें",
+      "updateKyc": "KYC अपडेट करें",
+      "blockchainConcept": "ब्लॉकचेन कॉन्सेप्ट",
+      "blockchainDesc": "आपकी KYC डिजिटल प्रमाणपत्र के रूप में सुरक्षित रूप से संग्रहीत है",
+      "blockchainVerified": "ब्लॉकचेन सत्यापित",
+      "fastVerification": "तेज़ सत्यापन • दोबारा अपलोड की आवश्यकता नहीं",
+      "recentActivity": "हाल की गतिविधि",
+      "status": "प्रगति में",
+      "bankingServices": "बैंकिंग सेवाएं",
+      "bankHistory": "बैंक इतिहास",
+      "loans": "ऋण",
+      "transactions": "लेन-देन",
+      "services": "सेवाएं"
+    },
+    "common": {
+      "continue": "जारी रखें",
+      "back": "पीछे",
+      "submit": "जमा करें",
+      "verify": "सत्यापित करें",
+      "confirm": "पुष्टि करें",
+      "cancel": "रद्द करें"
+    },
+    "aadhaar": {
+      "title": "आधार सत्यापन",
+      "subtitle": "अपने 12-अंकीय आधार नंबर का उपयोग करके अपनी पहचान सत्यापित करें",
+      "label": "आधार नंबर",
+      "placeholder": "XXXX XXXX XXXX",
+      "otpSent": "आपके आधार-लिंक्ड मोबाइल नंबर पर एक OTP भेजा गया है"
+    },
+    "mpin": {
+      "setup": "MPIN सेट करें",
+      "confirm": "MPIN की पुष्टि करें",
+      "enter4Digit": "सुरक्षित लॉगिन के लिए 4-अंकीय MPIN दर्ज करें",
+      "reEnter": "अपना 4-अंकीय MPIN पुनः दर्ज करें",
+      "matchError": "MPIN मेल नहीं खाते",
+      "success": "MPIN सफलतापूर्वक सेट किया गया!"
+    },
+    "declaration": {
+      "title": "घोषणा और समीक्षा",
+      "subtitle": "सबमिट करने से पहले कृपया अपने विवरण की समीक्षा करें",
+      "terms": "मैं नियमों और शर्तों और गोपनीयता नीति से सहमत हूँ",
+      "consent": "मैं इसके द्वारा आधार-आधारित eKYC सत्यापन के लिए अपनी सहमति देता हूँ",
+      "summary": "विवरण का सारांश",
+      "documents": "अपलोड किए गए दस्तावेज़"
+    },
+    "face": {
+      "title": "चेहरा सत्यापन",
+      "subtitle": "अपने फोन को आंखों के स्तर पर रखें",
+      "verified": "चेहरा सत्यापित!",
+      "matching": "आधार डेटा के साथ मिलान सफल रहा",
+      "instruction": "सुनिश्चित करें कि आप एक तटस्थ पृष्ठभूमि के साथ अच्छी तरह से प्रकाशित क्षेत्र में हैं",
+      "processing": "चेहरे की विशेषताओं का विश्लेषण किया जा रहा है...",
+      "verifyNow": "अभी सत्यापित करें"
+    },
+    "success": {
+      "title": "KYC सफलतापूर्वक जमा किया गया",
+      "subtitle": "आपका आवेदन प्राप्त हो गया है और हमारी अनुपालन टीम द्वारा संसाधित किया जा रहा है।",
+      "refId": "संदर्भ आईडी",
+      "submissionDate": "जमा करने की तिथि",
+      "status": "वर्तमान स्थिति",
+      "underReview": "समीक्षाधीन",
+      "nextSteps": "आगे क्या होगा?",
+      "step1": "हमारी टीम आपके दस्तावेजों का सत्यापन करती है (24-48 घंटे)",
+      "step2": "पृष्ठभूमि पहचान जांच पूरी होना",
+      "step3": "बैंकिंग सेवाओं तक पूर्ण पहुंच अनलॉक",
+      "goDashboard": "डैशबोर्ड पर जाएं"
+    },
+    "kycStart": {
+      "title": "अपनी पहचान सत्यापित करें",
+      "subtitle": "बैंकिंग नियमों का पालन करने और आपके खाते को सुरक्षित करने के लिए, हमें आपके विवरण सत्यापित करने की आवश्यकता है। यह एक बार की प्रक्रिया है।",
+      "needTitle": "आपको क्या चाहिए:",
+      "aadhaarTitle": "आधार कार्ड",
+      "aadhaarSub": "डिजिटल सत्यापन के लिए 12 अंकों की संख्या",
+      "mobileTitle": "लिंक्ड मोबाइल",
+      "mobileSub": "आधार के लिए सुरक्षित ओटीपी प्राप्त करने के लिए",
+      "videoTitle": "वीडियो केवाईसी",
+      "videoSub": "अच्छी तरह से प्रकाशित क्षेत्र में त्वरित चेहरा मिलान",
+      "secureNotice": "बैंक-ग्रेड 256-बिट एसएसएल एन्क्रिप्शन",
+      "begin": "सत्यापन शुरू करें"
+    },
+    "personal": {
+      "title": "व्यक्तिगत विवरण",
+      "basicInfo": "बुनियादी जानकारी",
+      "firstName": "पहला नाम",
+      "middleName": "मध्य नाम (वैकल्पिक)",
+      "lastName": "अंतिम नाम",
+      "dob": "जन्म तिथि",
+      "gender": "लिंग",
+      "mobile": "मोबाइल नंबर (केवल पढ़ने के लिए)",
+      "email": "ईमेल आईडी"
+    },
+    "docs": {
+      "title": "पहचान का प्रमाण अपलोड करें",
+      "subtitle": "सत्यापन के लिए कृपया अपने मूल दस्तावेजों की स्पष्ट फोटो अपलोड करें।",
+      "idType": "आईडी प्रूफ प्रकार",
+      "uploadFront": "सामने का हिस्सा अपलोड करें",
+      "uploadBack": "पिछला हिस्सा अपलोड करें",
+      "uploadSub": "स्पष्ट छवि या पीडीएफ",
+      "guideTitle": "अपलोड के लिए दिशा-निर्देश",
+      "guide1": "दस्तावेज मूल होना चाहिए (फोटोकॉपी नहीं)",
+      "guide2": "कैमरा फ्लैश से चमक या छाया से बचें",
+      "guide3": "दस्तावेज़ के चारों किनारे दिखाई देने चाहिए",
+      "cameraAlign": "आईडी को फ्रेम के अंदर संरेखित करें"
+    }
+  }
+}

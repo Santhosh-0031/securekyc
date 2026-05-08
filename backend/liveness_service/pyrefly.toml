@@ -1,0 +1,13 @@
+# Pyrefly configuration for the liveness_service
+# Tells the type-checker where to find the Silent-Face-Anti-Spoofing src modules.
+
+[python]
+# Point pyrefly at the virtual environment interpreter
+python_interpreter = ".venv/Scripts/python.exe"
+
+[project]
+# Extra search paths -- mirrors what server.py adds to sys.path at runtime
+search_paths = [
+    "Silent-Face-Anti-Spoofing",
+    "Silent-Face-Anti-Spoofing/src",
+]
